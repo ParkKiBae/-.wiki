@@ -1,4 +1,4 @@
-# 자기소개 
+## 자기소개 
 
   - 이름 : 박기배  
     
@@ -12,7 +12,6 @@
 
 https://andrewmaclachlan.github.io/CASA0005repo/geographic-information.html
 
-
-### 과제 제출
+## 과제제출
 
 https://docs.google.com/spreadsheets/d/1_kzpcoA09_TBKsJjSF1lH51hpHStETB0/edit?usp=sharing&ouid=108066913259336298437&rtpof=true&sd=true 
