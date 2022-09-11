@@ -1,0 +1,16 @@
+## QGIS 런던 자치구
+
+![london data store-2](https://user-images.githubusercontent.com/112919801/189533853-f629e014-ee07-423e-81d8-cb583278f57e.PNG)
+![fly tipping borough -1](https://user-images.githubusercontent.com/112919801/189533855-e47ef1ee-aa77-41b4-8aa5-6ab7ac75f71c.PNG)
+![london data store-1](https://user-images.githubusercontent.com/112919801/189533856-fdbcaf3b-e508-4ee2-860e-0748e58ce162.PNG)
+![qgis - 1](https://user-images.githubusercontent.com/112919801/189533860-15592af2-1d65-44d2-94e7-c16d8767e589.PNG)
+![qgis - 1 5 레이어로 끌고 오기](https://user-images.githubusercontent.com/112919801/189533863-b43873f2-e3f4-4b7b-97d1-8f8a6c8020e6.PNG)
+![qgis - 2 데이터 원본 관리자 탐색기 위](https://user-images.githubusercontent.com/112919801/189533868-0bf24cc4-7e74-405c-a4a8-92dc24725766.PNG)
+![qgis - 3](https://user-images.githubusercontent.com/112919801/189533876-b71e3fdc-2d5c-402a-a942-3419c3dcff03.PNG)
+![qgis - 4](https://user-images.githubusercontent.com/112919801/189533877-074abd17-3be8-4de6-90d4-39e4f5a4aa3c.PNG)
+![qgis - 5](https://user-images.githubusercontent.com/112919801/189533879-6637bb19-75ed-4ec2-be4b-d7a2ea848071.PNG)
+![qgis - 6](https://user-images.githubusercontent.com/112919801/189533881-54b27fcb-9075-48ad-a7e0-a7911e7c6f00.PNG)
+![qgis - 7](https://user-images.githubusercontent.com/112919801/189533882-ab27955c-c086-495d-adb9-536578f86f5d.PNG)
+![qgis - 8](https://user-images.githubusercontent.com/112919801/189533883-c17f2b53-e67e-4286-8053-d507c233d1aa.PNG)
+![qgis - 9](https://user-images.githubusercontent.com/112919801/189533884-6a6057aa-2ec0-483d-8e62-b26f5e9dfffe.PNG)
+![qgis - 10](https://user-images.githubusercontent.com/112919801/189533885-6fccde7c-51fe-4002-a4b1-70023338f76f.PNG)
