@@ -3,7 +3,13 @@
 
 ![london data store-1](https://user-images.githubusercontent.com/112919801/189533946-1f93918c-d482-498c-b01e-8a5fd04033ef.PNG)
 
+
+
 ![london data store-2](https://user-images.githubusercontent.com/112919801/189533951-deeede7d-afc7-4a64-a401-14b683936cdf.PNG)
+
+
+데이터 다운
+
 
 ![fly tipping borough -1](https://user-images.githubusercontent.com/112919801/189533959-da85fcca-0fb3-4351-851d-6c631f662386.PNG)
 
