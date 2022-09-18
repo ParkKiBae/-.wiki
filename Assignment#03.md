@@ -20,7 +20,7 @@ tmap_mode("plot")
 shape %>%  
   qtm(.,fill = **"563x"**)  
 
-코드 작성시 확인.
+코드 작성시 본인꺼 어떤식으로 되어있는지 확인.
 
 
 ![r-6](https://user-images.githubusercontent.com/112919801/190915517-3e248dd7-a284-4823-bc8d-3a92038ea9fa.PNG)
