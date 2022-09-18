@@ -17,7 +17,6 @@ shape 지정, 밑에 x - GSS_CODE  ,  y - Row Labels 을 지정할때 아까 myc
 
 library(tmap)
 tmap_mode("plot")
-# change the fill to your column name if different
 shape %>%
   qtm(.,fill = **"563x"**)
 
