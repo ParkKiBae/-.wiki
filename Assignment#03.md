@@ -15,10 +15,10 @@ shape 지정, 밑에 x - GSS_CODE  ,  y - Row Labels 을 지정할때 아까 myc
 ![rrrr](https://user-images.githubusercontent.com/112919801/190915452-86251087-39e0-43de-9c30-0bed934ecd71.PNG)
 
 
-library(tmap)
-tmap_mode("plot")
-shape %>%
-  qtm(.,fill = **"563x"**)
+library(tmap)  
+tmap_mode("plot")  
+shape %>%  
+  qtm(.,fill = **"563x"**)  
 
 코드 작성시 확인.
 
