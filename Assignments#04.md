@@ -50,7 +50,7 @@ Chapter 3에서  3.5 Part 1 projections 부분 따라하기
 ![인스톨 패키지 리지드](https://user-images.githubusercontent.com/112919801/193772520-517617e7-c8c5-44c0-84b3-2045b344b70f.PNG)
 
 
-- 1월부터 12월까지의 평균 온도 자료 R로 불러들이기
+## 1월부터 12월까지의 평균 온도 자료 R로 불러들이기
 
 ![월크 1](https://user-images.githubusercontent.com/112919801/193772563-645b2a1d-2317-4bc5-8100-5a6a7cf334a4.PNG)
 
