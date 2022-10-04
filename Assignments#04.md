@@ -23,9 +23,9 @@ Chapter 3에서  3.5 Part 1 projections 부분 따라하기
 
 
 
-## gadm36_AUS.gpkg 다운 받기
+- gadm36_AUS.gpkg 다운 받기
 
-## 이 자료의 투영 정보 확인하기.
+- 이 자료의 투영 정보 확인하기.
 
 ![pro 설정 1](https://user-images.githubusercontent.com/112919801/193771413-a2bd38e1-0411-4798-9b48-50861626f910.PNG)
 
