@@ -42,8 +42,9 @@ Chapter 3에서  3.5 Part 1 projections 부분 따라하기
 
 
  
-## WorldClim data 다운받기  - 경로설정이 중요함. 기본적인 오류는 여기서 발생했음.
-## 내 경로는 "C:/Users/KiBae/Documents/R/wk4/prac3_data/wc2.1_5m_tavg" 이곳에 세계 tif파일들을 저장함. 여기서 here 지정과 dir_base 지정을 확실하게 파악한 상태로 진행해야함.
+## WorldClim data 다운받기  
+- 경로설정이 중요함. 기본적인 오류는 여기서 발생했음.
+- 내 경로는 "C:/Users/KiBae/Documents/R/wk4/prac3_data/wc2.1_5m_tavg" 이곳에 세계 tif파일들을 저장함. 여기서 here 지정과 dir_base 지정을 확실하게 파악한 상태로 진행해야함.
 
 그리고 rigidal 이 없다고 오류나서 패키지 다운받아줌.
 
@@ -95,4 +96,6 @@ ff47db754f78.PNG)
 
 ![월크10 월별 지정](https://user-images.githubusercontent.com/112919801/193773354-870263db-5057-4fc5-978e-095e77af894f.PNG)
 
-## 시드니의 매월 평균온도 완성.
+
+
+시드니의 매월 평균온도 완성.
