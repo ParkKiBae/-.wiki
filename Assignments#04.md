@@ -55,8 +55,7 @@ Chapter 3에서  3.5 Part 1 projections 부분 따라하기
 
 ![월크 1](https://user-images.githubusercontent.com/112919801/193772563-645b2a1d-2317-4bc5-8100-5a6a7cf334a4.PNG)
 
-![월크3 dir 경로지정 오류](https://user-images.githubusercontent.com/112919801/193772639-21014358-c490-44e2-9c61-
-ff47db754f78.PNG)
+![월크3 dir 경로지정 오류](https://user-images.githubusercontent.com/112919801/193772639-21014358-c490-44e2-9c61-ff47db754f78.PNG)
 
 오류남.
 
