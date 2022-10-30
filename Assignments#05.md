@@ -27,7 +27,8 @@
 ## (속성으로 추출) gis_osm_pois_a_free_1.shp 의 호텔들을 전부 추출  ( 선택속성 -> fclass , 연산자 -> = , 값 -> hotel )
 
 
-![속성추출 후 위치로 추출](https://user-images.githubusercontent.com/112919801/198872969-c137e099-2bee-43aa-80c1-ba11c68a4f2f.PNG)
+![fclass](https://user-images.githubusercontent.com/112919801/198874536-4ffd24c3-b4bc-4874-866b-424af2a338b8.PNG)
+
 
 
 ## (위치로 추출) 런던 바운더리 내에 있는 호텔들만 표시 ( 객체 위치 -> 내부 / within )
@@ -63,6 +64,9 @@
 ![리스팅파일 속성으로 추출 entire](https://user-images.githubusercontent.com/112919801/198873471-3945e5d0-0587-45d8-8f0a-aac5f64feaf3.PNG)
 
 ## 추출된 Entire home/apt인 숙소들 중 365_availity 중 365 인 숙소를 추출 ( 속성으로 추출 "=" 연산자 사용 )
+
+
+![365](https://user-images.githubusercontent.com/112919801/198874548-ff6eb49a-4825-4a11-8a73-c0db797faa57.PNG)
 
 
 ## 추출된 Entire home/apt 이고 365 일 사용가능 한 숙소 중 런던 바운더리 내부에 있는 숙소만 추출 ( 위치로 추출 아까 추출한  Entire_365 에서  런던 내부 호텔인 것을 추출 스샷 못 찍음ㅠ)
